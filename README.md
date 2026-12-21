@@ -2,8 +2,8 @@
 ![CI Test](https://github.com/lmeller-git/lf-slots/actions/workflows/test.yml/badge.svg?branch=main)
 ![Safety Test](https://github.com/lmeller-git/lf-slots/actions/workflows/safety.yml/badge.svg?branch=main)
 ![no_std Test](https://github.com/lmeller-git/lf-slots/actions/workflows/nostd.yml/badge.svg?branch=main)
-[![Crates.io](https://img.shields.io/crates/v/lf-slots)](https://crates.io/crates/lf-slots)
-[![Docs.rs](https://docs.rs/lf-slots/badge.svg)](https://docs.rs/lf-slots)
+<!-- [![Crates.io](https://img.shields.io/crates/v/lf-slots)](https://crates.io/crates/lf-slots) -->
+<!-- [![Docs.rs](https://docs.rs/lf-slots/badge.svg)](https://docs.rs/lf-slots) -->
 
 
 # lf-slots
@@ -19,7 +19,6 @@ All storage types in this crate are safe to use in a concurrent context, strictl
 > [!WARNING]
 > This implementation is *NOT* linearizable.
 > A reader may conclude that the pool is empty, even though no linearizable point existed where the pool was truly empty.
-> This makes the current implementation highly unsafe to use unless linearizability is not a concern.
 
 ### Storage Types
 

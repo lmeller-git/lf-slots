@@ -5,7 +5,6 @@
 //! > [!WARNING]
 //! > This implementation is *NOT* linearizable.
 //! > A reader may conclude that the pool is empty, even though no linearizable point existed where the pool was truly empty.
-//! > This makes the current implementation highly unsafe to use unless linearizability is not a concern.
 //!
 //! ## Storage Types
 //!
